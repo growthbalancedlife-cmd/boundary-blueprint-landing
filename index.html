@@ -1,324 +1,633 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf8f5">
   <title>The Boundary Blueprint · Vision:MB</title>
-  <meta name="description" content="Neuroscience-informed PDF guide for building honest, humane boundaries without burning bridges.">
+  <meta name="description" content="A practical, somatic systems PDF workbook from Vision:MB and The Student &amp; The Teacher to protect your peace without guilt.">
+  <link rel="canonical" href="https://growthbalancedlife-cmd.github.io/boundary-blueprint-landing/">
+
+  <meta property="og:site_name" content="Vision:MB">
+  <meta property="og:title" content="The Boundary Blueprint (PDF Workbook) · Vision:MB">
+  <meta property="og:description" content="A Somatic Systems Guide to Clarity, Capacity &amp; Connection. Instant PDF download via Gumroad ($27 USD).">
+  <meta property="og:type" content="product">
+  <meta property="og:url" content="https://growthbalancedlife-cmd.github.io/boundary-blueprint-landing/">
+  <meta property="og:image" content="https://growthbalancedlife-cmd.github.io/boundary-blueprint-landing/assets/boundary-banner-16x9.jpg">
+  <meta property="og:image:width" content="2688">
+  <meta property="og:image:height" content="1512">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="product:brand" content="Vision:MB">
+  <meta property="product:availability" content="in stock">
+  <meta property="product:condition" content="new">
+  <meta property="product:price:amount" content="27.00">
+  <meta property="product:price:currency" content="USD">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "The Boundary Blueprint Workbook",
+    "image": [
+      "https://growthbalancedlife-cmd.github.io/boundary-blueprint-landing/assets/boundary-banner-16x9.jpg",
+      "https://growthbalancedlife-cmd.github.io/boundary-blueprint-landing/assets/boundary-editorial-3x4.jpg",
+      "https://growthbalancedlife-cmd.github.io/boundary-blueprint-landing/assets/boundary-somatic-3x4.jpg",
+      "https://growthbalancedlife-cmd.github.io/boundary-blueprint-landing/assets/ckf-triangle-1x1.jpg"
+    ],
+    "description": "A practical, somatic systems PDF workbook with nervous-system frameworks, the CKF Communication Triangle, 7-step Somatic Boundary Ladder, scripts, and repair rituals.",
+    "brand": {
+      "@type": "Brand",
+      "name": "Vision:MB"
+    },
+    "category": "Digital Educational Guide",
+    "offers": {
+      "@type": "Offer",
+      "url": "https://learnerguide.gumroad.com/l/boundary-blueprint",
+      "priceCurrency": "USD",
+      "price": "27.00",
+      "availability": "https://schema.org/InStock",
+      "seller": {
+        "@type": "Organization",
+        "name": "Vision:MB",
+        "url": "https://visionmb612.com"
+      }
+    }
+  }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --canvas: #faf8f5;
+      --alabaster: #f2ede4;
+      --clay: #d9c9b8;
+      --sage: #5e6f62;
+      --sage-soft: #c7d2c1;
+      --terracotta: #a95237;
+      --ochre: #c49a45;
+      --umber: #4a3f35;
+      --ink: #23211e;
+      --border: #c4bcb2;
+      --white: #fffefa;
+      --serif: "Cormorant Garamond", Georgia, serif;
+      --sans: "DM Sans", system-ui, sans-serif;
+      --mono: "DM Mono", ui-monospace, monospace;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+    body {
+      margin: 0;
+      background: var(--canvas);
+      color: var(--ink);
+      font: 16px/1.65 var(--sans);
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    a:focus-visible, summary:focus-visible {
+      outline: 3px solid var(--terracotta);
+      outline-offset: 4px;
+    }
+    .skip-link {
+      position: absolute;
+      z-index: 20;
+      top: .75rem;
+      left: .75rem;
+      padding: .65rem 1rem;
+      transform: translateY(-160%);
+      border-radius: 4px;
+      background: var(--white);
+      color: var(--ink);
+    }
+    .skip-link:focus { transform: translateY(0); }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      border-bottom: 1px solid var(--border);
+      background: rgba(250, 248, 245, .97);
+    }
+    .header-inner {
+      min-height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .brand {
+      display: block;
+      flex-shrink: 0;
+      line-height: 0;
+      text-decoration: none;
+    }
+    .brand img { display: block; width: 180px; height: auto; border-radius: 4px; }
+    .desktop-nav { display: flex; align-items: center; gap: clamp(14px, 2.4vw, 29px); }
+    .desktop-nav a, .mobile-menu a {
+      color: var(--umber);
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .desktop-nav a:hover, .mobile-menu a:hover { color: var(--terracotta); }
+    .button {
+      min-height: 46px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 10px 20px;
+      border: 1px solid var(--ink);
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.25;
+      text-align: center;
+      text-decoration: none;
+      transition: transform .18s ease, box-shadow .18s ease, background-color .18s ease;
+    }
+    .button:hover { transform: translateY(-1px); }
+    .button-primary {
+      background: var(--ink);
+      color: var(--canvas);
+      box-shadow: 0 2px 0 var(--ochre);
+    }
+    .button-primary:hover { background: #37322d; }
+    .button-secondary { border-color: var(--border); background: transparent; color: var(--ink); }
+    .button-secondary:hover { background: var(--white); }
+    .header-cta { min-height: 40px; padding: 9px 16px; }
+    .mobile-nav { display: none; }
+    .mobile-nav summary {
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      color: var(--ink);
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 700;
+      list-style: none;
+    }
+    .mobile-nav summary::-webkit-details-marker { display: none; }
+    .mobile-nav summary::after { content: "+"; margin-left: 8px; color: var(--terracotta); }
+    .mobile-nav[open] summary::after { content: "−"; }
+    .mobile-menu {
+      position: absolute;
+      top: calc(100% - 1px);
+      right: 18px;
+      left: 18px;
+      display: grid;
+      gap: 0;
+      padding: 8px 18px;
+      border: 1px solid var(--border);
+      background: var(--canvas);
+      box-shadow: 0 12px 28px rgba(35, 33, 30, .11);
+    }
+    .mobile-menu a { padding: 12px 0; border-bottom: 1px solid var(--border); }
+    .mobile-menu a:last-child { border-bottom: 0; }
+
+    .hero {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(310px, .92fr);
+      align-items: center;
+      gap: clamp(36px, 7vw, 88px);
+      padding-block: clamp(70px, 9vw, 112px);
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse at 86% 20%, rgba(199, 210, 193, .46), transparent 34%),
+        var(--canvas);
+    }
+    .hero::after {
+      position: absolute;
+      right: -260px;
+      bottom: -450px;
+      width: 720px;
+      height: 720px;
+      border: 1px solid rgba(94, 111, 98, .16);
+      border-radius: 50%;
+      content: "";
+      pointer-events: none;
+    }
+    .hero-copy, .hero-media { position: relative; z-index: 1; }
+    .eyebrow, .section-kicker, .mono {
+      color: var(--terracotta);
+      font: 500 10px/1.5 var(--mono);
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 21px;
+      padding: 7px 11px;
+      border-radius: 999px;
+      background: var(--sage-soft);
+      color: var(--ink);
+      letter-spacing: .08em;
+    }
+    h1, h2, h3, p { margin-top: 0; }
+    h1, h2, h3 { text-wrap: balance; }
+    h1 {
+      max-width: 670px;
+      margin-bottom: 19px;
+      font: 600 clamp(48px, 6vw, 77px)/.96 var(--serif);
+      letter-spacing: -.04em;
+    }
+    h1 em { color: var(--sage); font-weight: 500; }
+    .hero-description {
+      max-width: 575px;
+      margin-bottom: 0;
+      color: var(--umber);
+      font-size: clamp(16px, 1.5vw, 18px);
+      line-height: 1.72;
+    }
+    .product-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--ochre);
+      border-radius: 8px;
+      background: var(--white);
+      color: var(--umber);
+      font-size: 12px;
+    }
+    .product-badge strong { color: var(--ink); }
+    .badge-label {
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: var(--sage-soft);
+      color: var(--ink);
+      font: 500 9px/1.5 var(--mono);
+      letter-spacing: .03em;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 11px; margin-top: 24px; }
+    .hero-note { margin: 14px 0 0; color: var(--umber); font-size: 11px; }
+    .banner-wrap { padding-top: 26px; }
+    .banner-frame, .media-card { margin: 0; overflow: hidden; border: 1px solid var(--border); border-radius: 13px; background: var(--alabaster); }
+    .banner-frame { position: relative; aspect-ratio: 16 / 9; }
+    .banner-frame img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
+    .media-frame { overflow: hidden; aspect-ratio: 1 / 1; background: var(--alabaster); }
+    .media-frame.ratio-3-4 { aspect-ratio: 3 / 4; }
+    .media-frame.ratio-1-1 { aspect-ratio: 1 / 1; }
+    .media-frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .hero-media { width: min(100%, 470px); justify-self: center; box-shadow: 12px 16px 0 rgba(94, 111, 98, .08), 0 18px 48px rgba(35, 33, 30, .07); }
+    .hero-media img { object-position: center 42%; }
+    .visual-somatic img { object-position: 72% center; }
+    .media-caption { padding: 12px 15px; border-top: 1px solid var(--border); background: var(--canvas); color: var(--umber); font-size: 11px; }
+    .media-caption strong { display: block; margin-top: 2px; color: var(--ink); font: 600 18px/1.2 var(--serif); }
+
+    .section { padding-block: clamp(72px, 8vw, 102px); border-top: 1px solid var(--border); }
+    .section-heading { max-width: 670px; margin-bottom: 36px; }
+    .section-kicker { margin-bottom: 12px; }
+    h2 { margin-bottom: 13px; font: 600 clamp(36px, 4.5vw, 55px)/1.02 var(--serif); letter-spacing: -.03em; }
+    .section-heading > p:last-child { max-width: 600px; margin-bottom: 0; color: var(--umber); }
+    .modules-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px; }
+    .module-card {
+      min-height: 214px;
+      padding: 23px;
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      background: var(--white);
+    }
+    .module-card:nth-child(2), .module-card:nth-child(5) { background: var(--alabaster); }
+    .module-index { margin-bottom: 23px; color: var(--terracotta); font: 500 11px var(--mono); letter-spacing: .08em; }
+    .module-card h3 { margin-bottom: 8px; font: 600 24px/1.1 var(--serif); }
+    .module-card p { margin-bottom: 0; color: var(--umber); font-size: 13px; }
+    .frameworks-section { background: #eeece4; }
+    .frameworks-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: stretch; }
+    .framework-card {
+      padding: clamp(22px, 3vw, 30px);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--canvas);
+    }
+    .framework-card h3 { margin: 10px 0 8px; font: 600 26px/1.12 var(--serif); }
+    .framework-card > p:last-child { margin-bottom: 0; color: var(--umber); font-size: 13px; }
+    .framework-card-wide { grid-column: 1 / -1; }
+    .ckf-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 18px; }
+    .ckf-item { padding: 12px 13px; border-left: 2px solid var(--ochre); background: var(--alabaster); }
+    .ckf-item strong { display: block; margin-bottom: 3px; font: 600 17px var(--serif); }
+    .ckf-item span { color: var(--umber); font-size: 11px; }
+    .dimension-list { display: flex; flex-wrap: wrap; gap: 8px; margin: 15px 0 0; padding: 0; list-style: none; }
+    .dimension-list li { padding: 6px 10px; border: 1px solid var(--border); border-radius: 999px; background: var(--white); color: var(--umber); font-size: 11px; }
+    .ladder-route { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: 17px 0 0; padding: 0; list-style: none; }
+    .ladder-route li { padding: 7px 10px; border: 1px solid var(--border); border-radius: 4px; background: var(--white); color: var(--ink); font-size: 11px; }
+    .ladder-route li + li::before { content: "→"; margin-left: -19px; margin-right: 9px; color: var(--terracotta); }
+    .quote-band {
+      margin-top: 18px;
+      padding: 19px 22px;
+      border-left: 4px solid var(--terracotta);
+      border-radius: 8px;
+      background: var(--white);
+      color: var(--ink);
+      font: 500 23px/1.25 var(--serif);
+    }
+    .audience-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 17px; }
+    .audience-card, .companion-card { padding: clamp(24px, 3.6vw, 36px); border: 1px solid var(--border); border-radius: 12px; background: var(--white); }
+    .audience-card h2, .companion-card h2 { margin-top: 7px; font-size: clamp(31px, 3.6vw, 43px); }
+    .audience-list { display: grid; gap: 13px; margin: 21px 0 0; padding-left: 19px; color: var(--umber); font-size: 13px; }
+    .audience-list li::marker { color: var(--terracotta); }
+    .companion-card { background: var(--clay); }
+    .companion-card p { color: var(--umber); font-size: 13px; }
+    .companion-card .button { margin-top: 8px; }
+    .faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .faq-card { padding: 24px; border: 1px solid var(--border); border-radius: 10px; background: var(--white); }
+    .faq-card h3 { margin-bottom: 9px; font: 600 23px/1.15 var(--serif); }
+    .faq-card p { margin-bottom: 0; color: var(--umber); font-size: 13px; }
+    .faq-card .button { margin-top: 18px; }
+    .footer { padding: 35px 0 44px; border-top: 1px solid var(--border); color: var(--umber); font-size: 12px; }
+    .footer-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; }
+    .footer p { margin-bottom: 8px; }
+    .footer a { text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+    .copyright { margin: 20px 0 0; padding-top: 15px; border-top: 1px solid var(--border); color: #655b51; font: 10px var(--mono); }
+    @media (max-width: 850px) {
+      .hero { grid-template-columns: 1fr; gap: 45px; }
+      .hero-media { width: min(100%, 500px); justify-self: center; }
+      .modules-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 700px) {
+      .wrap { width: min(100% - 36px, 560px); }
+      .header-inner { min-height: 70px; gap: 9px; }
+      .desktop-nav { display: none; }
+      .mobile-nav { display: block; }
+      .brand img { width: min(155px, 35vw); }
+      .header-cta { min-height: 38px; margin-left: auto; padding: 8px 11px; font-size: 11px; }
+      .hero { gap: 38px; padding-block: 67px 65px; }
+      .hero-actions { align-items: stretch; flex-direction: column; }
+      .hero-actions .button { width: 100%; }
+      .modules-grid, .frameworks-grid, .audience-grid, .faq-grid { grid-template-columns: 1fr; }
+      .framework-card-wide { grid-column: auto; }
+      .module-card { min-height: 0; }
+      .section { padding-block: 67px; }
+      .section-heading { margin-bottom: 27px; }
+      .footer-row { flex-direction: column; }
+    }
+    @media (max-width: 430px) {
+      .wrap { width: calc(100% - 28px); }
+      .brand img { width: min(116px, 33vw); }
+      .header-cta { padding-inline: 9px; }
+      .ckf-row { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="container header-inner">
-      <a href="https://visionmb612.com" class="logo">Vision:MB</a>
-      <nav class="nav-links">
-        <a href="https://visionmb612.com">Home</a>
-        <a href="https://growthbalancedlife-cmd.github.io/student-teacher-visionmb/">The Student &amp; The Teacher</a>
-        <a href="https://growthbalancedlife-cmd.github.io/drop-kitchen-landing/">The D.R.O.P Kitchen</a>
-        <a href="https://growthbalancedlife-cmd.github.io/boundary-blueprint/">Interactive Workbook</a>
-        <a href="https://learnerguide.gumroad.com/l/boundaryblueprint" class="nav-cta">Get the Blueprint</a>
+    <div class="wrap header-inner">
+      <a class="brand" href="https://visionmb612.com" aria-label="Vision:MB home"><img src="assets/visionmb-logo.png" alt="" width="1368" height="288"></a>
+      <nav class="desktop-nav" aria-label="Primary">
+        <a href="#inside">What’s inside</a>
+        <a href="#frameworks">Frameworks</a>
+        <a href="#fit">Who it’s for</a>
+        <a href="#faq">FAQs</a>
       </nav>
+      <a class="button button-primary header-cta gumroad-cta" data-utm-content="nav_header" href="https://learnerguide.gumroad.com/l/boundary-blueprint" target="_blank" rel="noopener noreferrer">Get the Blueprint · $27</a>
+      <details class="mobile-nav">
+        <summary>Menu</summary>
+        <nav class="mobile-menu" aria-label="Mobile navigation">
+          <a href="#inside">What’s inside</a>
+          <a href="#frameworks">Frameworks</a>
+          <a href="#fit">Who it’s for</a>
+          <a href="#faq">FAQs</a>
+          <a href="https://growthbalancedlife-cmd.github.io/student-teacher-visionmb/">The Student &amp; The Teacher</a>
+        </nav>
+      </details>
     </div>
   </header>
 
-  <main>
-    <!-- Hero -->
-    <section class="hero">
-      <div class="container hero-inner">
-        <div class="hero-copy">
-          <p class="eyebrow">Boundary Blueprint · Vision:MB Ecosystem</p>
-          <h1>Build Boundaries Without Burning Bridges</h1>
-          <p class="hero-subtitle">
-            A practical, neuroscience-informed PDF guide to setting limits that protect your energy,
-            honor your values, and deepen the relationships that matter most.
-          </p>
-          <div class="hero-actions">
-            <a class="btn primary" href="https://learnerguide.gumroad.com/l/boundaryblueprint" target="_blank" rel="noopener">
-              Get The Boundary Blueprint (PDF)
-            </a>
-            <div class="hero-secondary-links">
-              <a href="https://visionmb612.com" target="_blank" rel="noopener">Visit Vision:MB Home</a>
-              <span>·</span>
-              <a href="https://growthbalancedlife-cmd.github.io/student-teacher-visionmb/" target="_blank" rel="noopener">
-                Explore The Student &amp; The Teacher
-              </a>
+  <main id="main">
+    <div class="wrap banner-wrap">
+      <figure class="banner-frame">
+        <img
+          src="assets/boundary-banner-16x9.jpg"
+          alt="The Boundary Blueprint banner showing a path through Awareness, Boundaries, Communication, and Respect. Price: $27."
+          width="2688"
+          height="1512"
+          fetchpriority="high"
+          decoding="async"
+        >
+      </figure>
+    </div>
+
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Vision:MB · The Student &amp; The Teacher series</p>
+        <h1 id="hero-title">Build Boundaries Without <em>Burning Bridges</em></h1>
+        <p class="hero-description">A somatic systems PDF workbook by Monty Blaylark to protect your peace without guilt—grounding clarity, capacity, and humane communication in your body first.</p>
+        <div class="product-badge" aria-label="Product pricing and delivery summary">
+          <span class="badge-label">Gumroad digital PDF</span>
+          <span><strong>$27 USD</strong> · 58-page workbook · Instant download</span>
+        </div>
+        <div class="hero-actions">
+          <a class="button button-primary gumroad-cta" data-utm-content="hero_primary" href="https://learnerguide.gumroad.com/l/boundary-blueprint" target="_blank" rel="noopener noreferrer">Get The Boundary Blueprint · $27 <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="https://growthbalancedlife-cmd.github.io/student-teacher-visionmb/">Open Workbook Companion</a>
+        </div>
+      </div>
+      <figure class="media-card hero-media">
+        <div class="media-frame ratio-3-4">
+          <img
+            src="assets/boundary-editorial-3x4.jpg"
+            alt="The Boundary Blueprint cover with the message Protect Your Peace Without Guilt."
+            width="2048"
+            height="2048"
+            fetchpriority="high"
+            decoding="async"
+          >
+        </div>
+        <figcaption class="media-caption">The Boundary Blueprint · 58-page PDF workbook</figcaption>
+      </figure>
+    </section>
+
+    <section class="section" id="inside" aria-labelledby="inside-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="section-kicker">What’s inside the PDF workbook</p>
+          <h2 id="inside-title">Five structured modules for real-life limits.</h2>
+          <p>Move from noticing your body's signals to communicating clearly, responding to pushback, and practicing repair.</p>
+        </div>
+        <div class="modules-grid">
+          <article class="module-card">
+            <p class="module-index">01 · Awareness</p>
+            <h3>Somatic Roots &amp; Compass</h3>
+            <p>Read your body's four signals—Pull Forward, Pull Back, Freeze, and Fawn—before over-committing.</p>
+          </article>
+          <article class="module-card">
+            <p class="module-index">02 · Structure</p>
+            <h3>Clarity, Capacity &amp; Dimensions</h3>
+            <p>Audit five somatic dimensions—Physical, Emotional, Time, Digital, Relational—and your Capacity Window.</p>
+          </article>
+          <article class="module-card">
+            <p class="module-index">03 · Ladder</p>
+            <h3>7-Step Boundary Ladder</h3>
+            <p>Move from Internal Check-In and Grounding through Reinforcement, Pause, and Consequence.</p>
+          </article>
+          <article class="module-card">
+            <p class="module-index">04 · Practice</p>
+            <h3>CKF Scripts &amp; Pushback</h3>
+            <p>Use Clear, Kind, Firm statements and stay regulated through guilt trips or resistance.</p>
+          </article>
+          <article class="module-card">
+            <p class="module-index">05 · Transmission</p>
+            <h3>Repair &amp; Relational Culture</h3>
+            <p>Practice the Acknowledge · Clarify · Reset · Reinforce loop and model boundary-healthy leadership.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section frameworks-section" id="frameworks" aria-labelledby="frameworks-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="section-kicker">Visual frameworks inside</p>
+          <h2 id="frameworks-title">Designed to be felt, practiced, and returned to.</h2>
+          <p>Explore the workbook's named tools for checking in with capacity and putting a boundary into words.</p>
+        </div>
+        <div class="frameworks-grid">
+          <figure class="media-card visual-somatic">
+            <div class="media-frame ratio-3-4">
+              <img
+                src="assets/boundary-somatic-3x4.jpg"
+                alt="A woman practicing somatic grounding beside an open Boundary Compass and Capacity Window journal."
+                width="2688"
+                height="1512"
+                loading="lazy"
+                decoding="async"
+              >
             </div>
-          </div>
-          <p class="hero-note">
-            From the Vision:MB ecosystem: tools for a growth-balanced life.
-          </p>
-        </div>
-        <div class="hero-card">
-          <div class="hero-card-inner">
-            <p class="card-label">PDF Guide</p>
-            <h2>The Boundary Blueprint</h2>
-            <p class="card-text">
-              Instant-access digital guide delivered via Gumroad, ready for your tablet, laptop,
-              or printed pages.
-            </p>
-            <ul class="card-list">
-              <li>Neuroscience-informed boundary foundations</li>
-              <li>Patterns, scripts, and reflection prompts</li>
-              <li>Maps and checklists for time, energy, and access</li>
+            <figcaption class="media-caption">Part I &amp; II<strong>Somatic Boundary Compass &amp; Capacity Window check-ins</strong></figcaption>
+          </figure>
+          <article class="framework-card">
+            <p class="mono">Part I &amp; II · Somatic check-ins</p>
+            <h3>Compass &amp; Capacity Window</h3>
+            <p>Notice Pull Forward, Pull Back, Freeze, or Fawn, then consider your capacity across these areas:</p>
+            <ul class="dimension-list" aria-label="Five somatic dimensions">
+              <li>Physical</li><li>Emotional</li><li>Time</li><li>Digital</li><li>Relational</li>
             </ul>
-            <a class="btn secondary" href="https://learnerguide.gumroad.com/l/boundaryblueprint" target="_blank" rel="noopener">
-              View on Gumroad
-            </a>
-          </div>
+          </article>
+          <article class="framework-card">
+            <p class="mono">Chapter 4.4 · Somatic edition</p>
+            <h3>The CKF Communication Triangle</h3>
+            <p>Three qualities to bring into a boundary conversation:</p>
+            <div class="ckf-row">
+              <div class="ckf-item"><strong>Clear</strong><span>The boundary</span></div>
+              <div class="ckf-item"><strong>Kind</strong><span>The tone</span></div>
+              <div class="ckf-item"><strong>Firm</strong><span>The follow-through</span></div>
+            </div>
+          </article>
+          <figure class="media-card visual-ckf">
+            <div class="media-frame ratio-1-1">
+              <img
+                src="assets/ckf-triangle-1x1.jpg"
+                alt="The CKF Communication Triangle: Clear is the boundary, Kind is the tone, and Firm is the follow-through."
+                width="2048"
+                height="2048"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <figcaption class="media-caption">Chapter 4.4<strong>The CKF Communication Triangle (Somatic Edition)</strong></figcaption>
+          </figure>
+          <article class="framework-card framework-card-wide">
+            <p class="mono">A repeatable practice</p>
+            <h3>The 7-Step Somatic Boundary Ladder</h3>
+            <p>Move from an internal check-in and grounding through reinforcement, pause, and consequence.</p>
+            <ol class="ladder-route" aria-label="Boundary Ladder elements named in the guide">
+              <li>Internal check-in</li><li>Grounding</li><li>Reinforcement</li><li>Pause</li><li>Consequence</li>
+            </ol>
+            <blockquote class="quote-band">“Firmness without clarity is aggression. Firmness without kindness is rigidity. Firmness with both is integrity.”</blockquote>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Outcomes -->
-    <section class="section section-outcomes">
-      <div class="container">
-        <div class="section-header">
-          <h2>What this Blueprint helps you do</h2>
-          <p>
-            Practical boundaries for people who carry a lot for others — in relationships, creative work,
-            caregiving, and community.
-          </p>
-        </div>
-        <div class="grid grid-2">
-          <div class="card">
-            <h3>Turn discomfort into clarity</h3>
-            <p>
-              Move from vague unease to clear boundary language you can say out loud without escalating conflict
-              or shutting down.
-            </p>
-          </div>
-          <div class="card">
-            <h3>See your patterns in motion</h3>
-            <p>
-              Recognize over-giving, people-pleasing, freezing, or control patterns and understand what your
-              nervous system is trying to protect.
-            </p>
-          </div>
-          <div class="card">
-            <h3>Map your real limits</h3>
-            <p>
-              Build a simple boundary map for time, energy, money, access, and emotional labor so your calendar
-              finally matches your values.
-            </p>
-          </div>
-          <div class="card">
-            <h3>Practice humane conversations</h3>
-            <p>
-              Use conversation starters and scripts as scaffolding while you build your own voice for honest,
-              humane boundary-setting.
-            </p>
-          </div>
-        </div>
-        <div class="section-cta">
-          <a class="btn primary" href="https://learnerguide.gumroad.com/l/boundaryblueprint" target="_blank" rel="noopener">
-            Get The Boundary Blueprint on Gumroad
-          </a>
-          <p class="section-note">
-            After you grab the PDF, use the interactive workbook as your living practice space.
-            <a href="https://growthbalancedlife-cmd.github.io/boundary-blueprint/" target="_blank" rel="noopener">Open the workbook companion</a>.
-          </p>
-        </div>
+    <section class="section" id="fit" aria-labelledby="fit-title">
+      <div class="wrap audience-grid">
+        <article class="audience-card">
+          <p class="section-kicker">Who this is for</p>
+          <h2 id="fit-title">Built for people who carry a lot.</h2>
+          <ul class="audience-list">
+            <li><strong>Creatives &amp; founders:</strong> Protect client scope, creative energy, and studio hours.</li>
+            <li><strong>Caregivers &amp; stewards:</strong> Say “no” or “not right now” without abandoning care.</li>
+            <li><strong>Growth-minded readers:</strong> Pair reflective reading with steady daily somatic practice.</li>
+          </ul>
+        </article>
+        <article class="companion-card">
+          <p class="section-kicker">Companion workflow</p>
+          <h2>PDF Workbook + Interactive Space</h2>
+          <p>Download the Gumroad PDF for offline reading, diagrams, and printable maps, then log ongoing reflection inside The Student &amp; The Teacher companion.</p>
+          <a class="button button-secondary" href="https://growthbalancedlife-cmd.github.io/student-teacher-visionmb/">Explore The Student &amp; The Teacher</a>
+        </article>
       </div>
     </section>
 
-    <!-- Inside -->
-    <section class="section section-inside">
-      <div class="container">
-        <div class="section-header">
-          <h2>What’s inside the PDF guide</h2>
-          <p>
-            Structured so you can read, reflect, and return as your relationships and responsibilities evolve.
-          </p>
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="section-kicker">Details &amp; FAQs</p>
+          <h2 id="faq-title">Before you download.</h2>
         </div>
-        <div class="grid grid-3">
-          <div class="card">
-            <h3>Foundations</h3>
-            <p>
-              Why boundaries matter for your brain and nervous system, and how they connect to resilience,
-              recovery, and creative focus.
-            </p>
-          </div>
-          <div class="card">
-            <h3>Patterns &amp; Profiles</h3>
-            <p>
-              Common boundary styles and scenarios so you can see your own default moves in real-life context.
-            </p>
-          </div>
-          <div class="card">
-            <h3>Scripts &amp; Phrases</h3>
-            <p>
-              Conversation starters and boundary statements you can adapt to your own voice and situations.
-            </p>
-          </div>
-          <div class="card">
-            <h3>Maps &amp; Checklists</h3>
-            <p>
-              Printable and digital-friendly prompts that help you track limits around time, energy, money,
-              and emotional labor.
-            </p>
-          </div>
-          <div class="card">
-            <h3>Practice &amp; Reflection</h3>
-            <p>
-              Guided questions and mini-exercises to integrate boundaries into your daily decisions and
-              commitments.
-            </p>
-          </div>
-        </div>
-        <p class="section-note">
-          Delivered instantly as a downloadable PDF via Gumroad.
-          <a href="https://learnerguide.gumroad.com/l/boundaryblueprint" target="_blank" rel="noopener">Preview on Gumroad</a>.
-        </p>
-      </div>
-    </section>
-
-    <!-- Ecosystem -->
-    <section class="section section-ecosystem">
-      <div class="container">
-        <div class="section-header">
-          <h2>Part of The Student &amp; The Teacher journey</h2>
-          <p>
-            The Boundary Blueprint sits alongside other Vision:MB projects that help you learn, unlearn,
-            and practice new ways of being in relationship with yourself and others.
-          </p>
-        </div>
-        <div class="grid grid-3">
-          <div class="card">
-            <h3>The Boundary Blueprint</h3>
-            <p>
-              Define your limits, values, and patterns so you can make decisions that respect your capacity
-              and care.
-            </p>
-            <a href="https://learnerguide.gumroad.com/l/boundaryblueprint" target="_blank" rel="noopener" class="text-link">
-              Get the PDF guide
-            </a>
-          </div>
-          <div class="card">
-            <h3>The Student &amp; The Teacher</h3>
-            <p>
-              Ongoing reflection prompts and structures for living a growth-balanced life as both learner
-              and guide.
-            </p>
-            <a href="https://growthbalancedlife-cmd.github.io/student-teacher-visionmb/" target="_blank" rel="noopener" class="text-link">
-              Visit the experience
-            </a>
-          </div>
-          <div class="card">
-            <h3>The D.R.O.P Kitchen</h3>
-            <p>
-              Diverse Recipes Outstanding Palate — a culinary expression of care, culture, and creative
-              boundaries around nourishment.
-            </p>
-            <a href="https://growthbalancedlife-cmd.github.io/drop-kitchen-landing/" target="_blank" rel="noopener" class="text-link">
-              Explore The D.R.O.P Kitchen
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- For who -->
-    <section class="section section-forwho">
-      <div class="container">
-        <div class="section-header">
-          <h2>Who this is especially for</h2>
-          <p>
-            If you hold space for others and often feel stretched thin, this guide was built with you in mind.
-          </p>
-        </div>
-        <div class="grid grid-2">
-          <div class="card">
-            <h3>Creatives &amp; entrepreneurs</h3>
-            <p>
-              Set clearer boundaries with clients, collaborators, and social media so your work stays aligned
-              with your values.
-            </p>
-          </div>
-          <div class="card">
-            <h3>Caregivers &amp; community builders</h3>
-            <p>
-              Learn to say “no” and “not right now” without abandoning your care for others or yourself.
-            </p>
-          </div>
-          <div class="card">
-            <h3>Healing &amp; recovery journeys</h3>
-            <p>
-              Ground boundary work in compassion and nervous system awareness instead of harsh self-judgment.
-            </p>
-          </div>
-          <div class="card">
-            <h3>Anyone feeling “too responsible”</h3>
-            <p>
-              Reclaim space and agency while still honoring the relationships you want to keep.
-            </p>
-          </div>
-        </div>
-        <div class="section-cta">
-          <a class="btn primary" href="https://learnerguide.gumroad.com/l/boundaryblueprint" target="_blank" rel="noopener">
-            Get The Boundary Blueprint (PDF)
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Details & FAQ -->
-    <section class="section section-details">
-      <div class="container">
-        <div class="section-header">
-          <h2>Details &amp; FAQs</h2>
-          <p>
-            A few quick notes before you step into the work.
-          </p>
-        </div>
-        <div class="grid grid-2">
-          <div>
-            <h3>Details</h3>
-            <ul class="bullet-list">
-              <li><strong>Format:</strong> PDF digital guide.</li>
-              <li><strong>Delivery:</strong> Instant download via Gumroad after purchase.</li>
-              <li><strong>Use:</strong> Read on any device, annotate digitally, or print selected sections.</li>
-            </ul>
-          </div>
-          <div>
-            <h3>FAQs</h3>
-            <ul class="bullet-list">
-              <li>
-                <strong>Is this therapy?</strong><br>
-                No. It’s educational and reflection-focused, meant to complement therapy or coaching, not
-                replace it.
-              </li>
-              <li>
-                <strong>Do I need a neuroscience background?</strong><br>
-                No. Concepts are explained in plain language with practical examples and prompts.
-              </li>
-              <li>
-                <strong>Can I use this with clients or groups?</strong><br>
-                You can draw on the ideas to inform your work, but this isn’t a licensing package or
-                clinical protocol.
-              </li>
-            </ul>
-          </div>
+        <div class="faq-grid">
+          <article class="faq-card">
+            <h3>Format &amp; delivery · $27 USD</h3>
+            <p>Instant PDF download via Gumroad after checkout. Read on tablet, laptop, or phone, or print selected checklists and diagrams.</p>
+            <a class="button button-primary gumroad-cta" data-utm-content="faq_card" href="https://learnerguide.gumroad.com/l/boundary-blueprint" target="_blank" rel="noopener noreferrer">Buy on Gumroad · $27 <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="faq-card">
+            <h3>Clinical scope</h3>
+            <p>Educational and reflection-focused—designed to complement therapy or coaching, not replace clinical care or serve as a group licensing package.</p>
+          </article>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-links">
-        <a href="https://visionmb612.com" target="_blank" rel="noopener">Vision:MB Home</a>
-        <a href="https://learnerguide.gumroad.com/l/boundaryblueprint" target="_blank" rel="noopener">Boundary Blueprint on Gumroad</a>
-        <a href="https://growthbalancedlife-cmd.github.io/student-teacher-visionmb/" target="_blank" rel="noopener">The Student &amp; The Teacher</a>
-        <a href="https://growthbalancedlife-cmd.github.io/drop-kitchen-landing/" target="_blank" rel="noopener">The D.R.O.P Kitchen</a>
-        <a href="https://growthbalancedlife-cmd.github.io/boundary-blueprint/" target="_blank" rel="noopener">Workbook Companion</a>
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-row">
+        <div>
+          <p><strong>Vision:MB</strong> · <a href="https://visionmb612.com">visionmb612.com</a> · <a href="mailto:vision4futureic@gmail.com">vision4futureic@gmail.com</a></p>
+          <p>Ecosystem: <a href="https://growthbalancedlife-cmd.github.io/student-teacher-visionmb/">The Student &amp; The Teacher</a> (@thestudent.n.theteacher)</p>
+        </div>
+        <nav class="footer-links" aria-label="Other Vision:MB projects">
+          <a href="https://growthbalancedlife-cmd.github.io/boundary-blueprint-landing/">Boundary Blueprint Overview</a>
+          <a href="https://growthbalancedlife-cmd.github.io/drop-kitchen-landing/">The D.R.O.P Kitchen</a>
+          <a href="https://drop-kitchen-storefront.vercel.app">D.R.O.P Kitchen Storefront</a>
+        </nav>
       </div>
-      <p class="footer-note">
-        Part of the Vision:MB ecosystem for a growth-balanced life.
-      </p>
+      <p class="copyright">© Vision:MB · The Boundary Blueprint</p>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      const incoming = new URLSearchParams(window.location.search);
+      const defaults = {
+        utm_source: incoming.get("utm_source") || "visionmb_landing",
+        utm_medium: incoming.get("utm_medium") || "web_cta",
+        utm_campaign: incoming.get("utm_campaign") || "boundary_blueprint"
+      };
+      const optionalTerm = incoming.get("utm_term");
+
+      document.querySelectorAll("a.gumroad-cta").forEach(function (link) {
+        const url = new URL(link.href);
+        url.searchParams.set("utm_source", defaults.utm_source);
+        url.searchParams.set("utm_medium", defaults.utm_medium);
+        url.searchParams.set("utm_campaign", defaults.utm_campaign);
+        const slot = link.getAttribute("data-utm-content") || incoming.get("utm_content");
+        if (slot) url.searchParams.set("utm_content", slot);
+        if (optionalTerm) url.searchParams.set("utm_term", optionalTerm);
+        link.href = url.toString();
+      });
+    })();
+  </script>
 </body>
 </html>
